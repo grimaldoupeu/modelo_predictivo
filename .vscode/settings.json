@@ -1,0 +1,29 @@
+{
+    "python.defaultInterpreterPath": "python3.13",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.linting.pylintPath": "pylint",
+    "python.formatting.provider": "black",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.include": [
+        "${workspaceFolder}/**/*.py"
+    ],
+    "python.analysis.exclude": [
+        "**/node_modules",
+        "**/__pycache__",
+        "**/.*"
+    ],
+    "python.analysis.stubPath": "${workspaceFolder}",
+    "python.analysis.useLibraryCodeForTypes": true,
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.python",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    "pylance.typeCheckingMode": "basic",
+    "pylance.reportMissingModuleSource": false,
+    "pylance.reportMissingImports": true,
+    "pylance.reportMissingStubs": false
+}

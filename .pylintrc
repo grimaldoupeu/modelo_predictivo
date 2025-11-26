@@ -1,0 +1,18 @@
+# Configuración de análisis para VS Code Pylance
+
+[MASTER]
+# Agregar carpetas con módulos personalizados
+init-hook = 'import sys; sys.path.extend([".", ".venv/lib/python3.13/site-packages"])'
+
+[MESSAGES CONTROL]
+# Deshabilitar advertencias sobre módulos faltantes
+disable = 
+    missing-module-docstring,
+    missing-function-docstring,
+    missing-class-docstring,
+    no-name-in-module,
+    import-error
+
+[TYPECHECK]
+# Permitir módulos no encontrados
+ignore-on-no-return = True
